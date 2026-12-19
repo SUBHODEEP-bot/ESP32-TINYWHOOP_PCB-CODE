@@ -1,5 +1,9 @@
 # ESP32 TinyWhoop — Custom PCB and Firmware
 
+<p align="center">
+  <img src="drone/drone.png" alt="3D render of the custom ESP32 TinyWhoop PCB" width="720">
+</p>
+
 An original ESP32-C3 brushed quadcopter project: custom KiCad schematic and PCB files, production exports, and Arduino firmware for Wi-Fi phone control.
 
 ## Original design
